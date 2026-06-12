@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palate — Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FAF6F1; --card: #FFFDF9; --ink: #2B2420; --ink-soft: #574B41;
+    --muted: #9A8C7B; --saffron: #E0793D; --saffron-dark: #C8631F;
+    --hairline: #ECE1D3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Hanken Grotesk", -apple-system, sans-serif;
+    line-height: 1.6;
+  }
+  main { max-width: 620px; margin: 0 auto; padding: 56px 24px 80px; }
+  .mark {
+    width: 56px; height: 56px; border-radius: 14px; background: #2B2420;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Newsreader", Georgia, serif; font-size: 32px; color: #FDFBF7;
+  }
+  .mark span { color: var(--saffron); }
+  h1 {
+    font-family: "Newsreader", Georgia, serif; font-weight: 500;
+    font-size: 42px; line-height: 1.15; margin: 24px 0 8px;
+  }
+  .tagline { font-style: italic; font-family: "Newsreader", Georgia, serif;
+    color: var(--muted); font-size: 18px; margin: 0 0 36px; }
+  h2 {
+    font-family: "Newsreader", Georgia, serif; font-weight: 500;
+    font-size: 24px; margin: 40px 0 10px;
+  }
+  p, li { color: var(--ink-soft); font-size: 16px; }
+  a { color: var(--saffron-dark); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .card {
+    background: var(--card); border: 1px solid var(--hairline);
+    border-radius: 16px; padding: 22px 24px; margin: 14px 0;
+  }
+  .card h3 { font-family: "Newsreader", Georgia, serif; font-weight: 500;
+    font-size: 19px; margin: 0 0 6px; }
+  .card p { margin: 0; font-size: 15px; }
+  .button {
+    display: inline-block; background: var(--saffron); color: #FFF7EF;
+    padding: 14px 28px; border-radius: 14px; font-weight: 600; font-size: 16px;
+    margin-top: 8px;
+  }
+  .button:hover { text-decoration: none; opacity: .92; }
+  footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--hairline);
+    color: var(--muted); font-size: 13.5px; }
+  footer .wordmark { font-family: "Newsreader", Georgia, serif; font-style: italic;
+    font-size: 16px; color: var(--ink-soft); }
+  footer .wordmark span { color: var(--saffron); }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark">P<span>.</span></div>
+  <h1>Palate support</h1>
+  <p class="tagline">You eat 1,100 meals a year. You remember five.</p>
+
+  <p>Palate is a personal food diary for iPhone — the tasting menus and the
+  Tuesday leftovers, the restaurants and your own stove. No feed, no
+  followers, no streaks.</p>
+
+  <h2>Get in touch</h2>
+  <p>Questions, trouble, or an idea for the diary? Email is the fastest way
+  to reach a human.</p>
+  <a class="button" href="mailto:jacob.sanders90@gmail.com?subject=Palate%20support">Email support</a>
+
+  <h2>Common questions</h2>
+  <div class="card">
+    <h3>Where is my diary stored?</h3>
+    <p>On your iPhone, and nowhere else. There's no account and no server.
+    You can back up to your own iCloud Drive from Settings, and export
+    everything as JSON or CSV any time.</p>
+  </div>
+  <div class="card">
+    <h3>How does dish recognition work?</h3>
+    <p>Photos are recognized on-device with Apple's intelligence frameworks.
+    Nothing you photograph or write ever leaves your phone.</p>
+  </div>
+  <div class="card">
+    <h3>I got a new phone — how do I move my diary?</h3>
+    <p>On the old phone: Settings → Back up to iCloud Drive (or Export
+    everything as JSON). On the new phone: Settings → Import from export or
+    backup. Photos ride along with iCloud backups.</p>
+  </div>
+  <div class="card">
+    <h3>How do I log faster?</h3>
+    <p>Say "Log a dish in Palate" to Siri, add the Log a Dish control to
+    Control Center or your Action button, or long-press any dish to log it
+    again.</p>
+  </div>
+  <div class="card">
+    <h3>How do I delete my data?</h3>
+    <p>Delete any dish from its page (it's permanent — there's no trash
+    can), or delete the app to remove everything. We can't see or recover
+    your diary; it was never ours.</p>
+  </div>
+
+  <h2>Privacy</h2>
+  <p>Palate collects no data. Read the whole policy — it's one paragraph —
+  at <a href="privacy.html">the privacy page</a>.</p>
+
+  <footer>
+    <div class="wordmark">Palate<span>.</span></div>
+    <p>© 2026 Jacob Sanders · <a href="privacy.html">Privacy policy</a></p>
+  </footer>
+</main>
+</body>
+</html>
