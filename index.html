@@ -8,9 +8,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #FAF6F1; --card: #FFFDF9; --ink: #2B2420; --ink-soft: #574B41;
-    --muted: #9A8C7B; --saffron: #E0793D; --saffron-dark: #C8631F;
-    --hairline: #ECE1D3;
+    --bg: #F5F7F3; --card: #FFFFFF; --ink: #26382C; --ink-soft: #43594A;
+    --muted: #617168; --saffron: #45704E; --saffron-dark: #34573D;
+    --hairline: #DCE5DB;
   }
   * { box-sizing: border-box; }
   body {
@@ -20,7 +20,7 @@
   }
   main { max-width: 620px; margin: 0 auto; padding: 56px 24px 80px; }
   .mark {
-    width: 56px; height: 56px; border-radius: 14px; background: #2B2420;
+    width: 56px; height: 56px; border-radius: 14px; background: #26382C;
     display: flex; align-items: center; justify-content: center;
     font-family: "Newsreader", Georgia, serif; font-size: 32px; color: #FDFBF7;
   }
@@ -68,6 +68,9 @@
   Tuesday leftovers, the restaurants and your own stove. No feed, no
   followers, no streaks.</p>
 
+  <h2>Launch availability</h2>
+  <p>Palate is in TestFlight testing. The public App Store download link will appear on <a href="https://jsanders0501.github.io/palate/">the Palate website</a> after Apple approves the app.</p>
+
   <h2>Get in touch</h2>
   <p>Questions, trouble, or an idea for the diary? Email is the fastest way
   to reach a human.</p>
@@ -76,20 +79,16 @@
   <h2>Common questions</h2>
   <div class="card">
     <h3>Where is my diary stored?</h3>
-    <p>On your iPhone, and nowhere else. There's no account and no server.
-    You can back up to your own iCloud Drive from Settings, and export
-    everything as JSON or CSV any time.</p>
+    <p>On your iPhone. There is no Palate account or server. Optional backups go to your own iCloud Drive. JSON exports include diary data and photos; CSV exports contain a table of your entries.</p>
   </div>
   <div class="card">
     <h3>How does dish recognition work?</h3>
     <p>Photos are recognized on-device with Apple's intelligence frameworks.
-    Nothing you photograph or write ever leaves your phone.</p>
+    Recognition happens on your phone. Sharing and backups only happen when you choose them.</p>
   </div>
   <div class="card">
     <h3>I got a new phone — how do I move my diary?</h3>
-    <p>On the old phone: Settings → Back up to iCloud Drive (or Export
-    everything as JSON). On the new phone: Settings → Import from export or
-    backup. Photos ride along with iCloud backups.</p>
+    <p>On the old phone: Settings → Export everything as JSON. Save the file somewhere you can access on your new phone. On the new phone: Settings → Import from export or backup, then choose that JSON file. New exports include photos. Older exports may contain entries only; keep their original photos folder alongside the JSON when importing.</p>
   </div>
   <div class="card">
     <h3>How do I log faster?</h3>
@@ -105,8 +104,7 @@
   </div>
 
   <h2>Privacy</h2>
-  <p>Palate collects no data. Read the whole policy — it's one paragraph —
-  at <a href="privacy.html">the privacy page</a>.</p>
+  <p>Palate collects no data. Read how on-device processing, Apple Maps, backups, and exports work at <a href="privacy.html">the privacy page</a>.</p>
 
   <footer>
     <div class="wordmark">Palate<span>.</span></div>
